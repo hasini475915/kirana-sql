@@ -14,3 +14,4 @@ for table in ["shop", "products", "customers", "sales", "sale_items"]:
 
 print("Shop type:", con.execute("SELECT shop_type FROM shop").fetchone()[0])
 con.close()
+
