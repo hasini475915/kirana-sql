@@ -1,0 +1,3 @@
+# the database is rebuilt from kirana.sql by load.py
+*.db
+__pycache__/
